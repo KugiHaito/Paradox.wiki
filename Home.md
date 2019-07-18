@@ -2,5 +2,5 @@
 
 ### To continue select your language:
 
-- [[English|getting-start]]
-- [[Portuguese (Brazil)|começando]]
+- [English](https://github.com/KugiHaito/Paradox/wiki/getting-start)
+- [Portuguese (Brazil)](https://github.com/KugiHaito/Paradox/wiki/começando)
