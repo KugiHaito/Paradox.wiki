@@ -1,4 +1,4 @@
-# Welcome to Paradox wiki!
+## Welcome to Paradox wiki!
 
 ### To continue select your language:
 
